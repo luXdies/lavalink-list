@@ -181,3 +181,12 @@ Port     : 9018
 Password : youshallnotpass
 Secure   : false
 ```
+
+### Hosted by @ [Amla](https://amla.beer)
+Version 4.x | Supported platforms: YouTube, YouTube Music, Spotify, Apple Music, JioSaavn, SoundCloud, Bandcamp, Twitch, Vimeo, HTTP Streams, Flowery TTS. 
+```bash
+Host : lava.amla.beer
+Port : 25629
+Password : "amlacooks"
+Secure : false
+```
