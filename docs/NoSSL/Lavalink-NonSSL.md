@@ -97,3 +97,12 @@ Port : 26245
 Password : "glaceyt"
 Secure : false
 ```
+
+### Hosted by @ [Amla](https://amla.beer)
+[Support Server](https://amla.beer/help)
+```bash
+Host : lava.amla.beer
+Port : 25629
+Password : "amlacooks"
+Secure : false
+```
